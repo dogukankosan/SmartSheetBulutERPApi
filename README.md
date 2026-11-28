@@ -5,7 +5,8 @@
 ![Issues](https://img.shields.io/github/issues/dogukankosan/SmartSheetBulutERPApi)
 ![Last Commit](https://img.shields.io/github/last-commit/dogukankosan/SmartSheetBulutERPApi)
 
-<img width="1514" height="810" alt="ss" src="https://github.com/user-attachments/assets/1707075b-e559-459a-8a19-bb2f98514e77" />
+<img width="800" height="428" alt="17" src="https://github.com/user-attachments/assets/892ba58f-10a7-4d15-9308-0051d96162ff" />
+
 
 
 > **SmartSheetBulutERPApi**, Logo Bulut ERP sisteminden fatura verilerini otomatik olarak çekerek Smartsheet platformuna aktaran ve Smartsheet'teki onaylı gider kayıtlarını Logo'ya fatura olarak gönderen, lisans bazlı çalışan bir masaüstü C#/.NET entegrasyon uygulamasıdır.
