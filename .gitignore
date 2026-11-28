@@ -1,0 +1,34 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+PubTmp/
+TestResults/
+
+# NuGet
+packages/
+*.nupkg
+
+# Publish
+PublishProfiles/
+*.pubxml
+*.pubxml.user
+
+# Setup output
+*.msi
+setup.exe
+
+# Local secrets / runtime data
+appsettings.*.local.json
+JSONLog/
+*.log
