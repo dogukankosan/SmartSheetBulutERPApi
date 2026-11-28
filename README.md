@@ -81,6 +81,7 @@ cd SmartSheetBulutERPApi
 2. **Projeyi Visual Studio ile Aç ve Derle**
 
 3. **Lisans API'yi Yapılandır (`SmartSheetLicenceApi`):**
+   - `SmartSheetLicenceApi/Database/SmartSheetLicense_Setup.sql` dosyasını SSMS ile çalıştırarak lisans veritabanını (`Licenses`) oluşturun; ardından sadece `LicenseKey` içeren bir kayıt ekleyin, uygulama aktivasyonda diğer alanları doldurur
    - `appsettings.json` içindeki `DefaultConnection` alanına kendi SQL Server bilgilerinizi girin
    - Masaüstü uygulamada `Classes/LicenseApiClient.cs` ve `Classes/LicenseManager.cs` içindeki `API_BASE_URL` değerini lisans API adresinize göre güncelleyin (varsayılan: `http://localhost:1020/api/license`)
 
