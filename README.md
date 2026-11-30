@@ -5,7 +5,8 @@
 ![Issues](https://img.shields.io/github/issues/dogukankosan/SmartSheetBulutERPApi)
 ![Last Commit](https://img.shields.io/github/last-commit/dogukankosan/SmartSheetBulutERPApi)
 
-<img width="800" height="428" alt="17" src="https://github.com/user-attachments/assets/7568dbb0-0674-438e-9137-97bd4c0f3dcf" />
+<img width="1406" height="752" alt="smart" src="https://github.com/user-attachments/assets/d0d877c2-d161-490d-b7c9-0bb065f589d6" />
+
 
 
 
